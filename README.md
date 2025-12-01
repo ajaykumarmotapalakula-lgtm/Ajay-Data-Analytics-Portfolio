@@ -1,6 +1,6 @@
 # Ajay-Data-Analytics-Portfolio
 Power BI + SQL BI Projects — Ajay
-/Ajay-Data-Analytics-Portfolio
+Ajay-Data-Analytics-Portfolio
 │
 ├── README.md
 ├── 01-Sales-Basics-Dashboard
